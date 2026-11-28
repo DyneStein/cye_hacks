@@ -814,7 +814,7 @@ export default function HostWorkspace({
                 />
                 {floor.learning && ahead === 0 && (
                   <p className="text-xs text-gray-11">
-                    Free-up times are rough until Mezbaan has learned from your own meals (
+                    Free-up times are rough until dish.ly has learned from your own meals (
                     {floor.mealsLearned} so far). Tap &ldquo;Guests left&rdquo; when tables empty.
                   </p>
                 )}

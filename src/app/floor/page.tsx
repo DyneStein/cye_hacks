@@ -8,7 +8,7 @@ import HostWorkspace from "@/components/host/HostWorkspace";
 import { LogoMark } from "@/components/Brand";
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "Host · Mezbaan" };
+export const metadata: Metadata = { title: "Host · dish.ly" };
 
 /**
  * The host stand: the live room, the night's bookings and the waiting list

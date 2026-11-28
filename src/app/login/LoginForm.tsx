@@ -77,7 +77,7 @@ export default function LoginForm({ demo }: { demo: boolean }) {
             <button
               type="button"
               disabled={busy}
-              onClick={() => signIn("owner@mezbaan.demo", "demo1234")}
+              onClick={() => signIn("owner@dishly.demo", "demo1234")}
               className="min-h-10 rounded-lg bg-panel text-sm font-medium ring-1 ring-gray-6 hover:bg-gray-3"
             >
               Owner
@@ -85,7 +85,7 @@ export default function LoginForm({ demo }: { demo: boolean }) {
             <button
               type="button"
               disabled={busy}
-              onClick={() => signIn("host@mezbaan.demo", "demo1234")}
+              onClick={() => signIn("host@dishly.demo", "demo1234")}
               className="min-h-10 rounded-lg bg-panel text-sm font-medium ring-1 ring-gray-6 hover:bg-gray-3"
             >
               Host

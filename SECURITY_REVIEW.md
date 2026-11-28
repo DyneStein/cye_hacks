@@ -1,4 +1,4 @@
-# Security review (cye_hacks / Mezbaan)
+# Security review (cye_hacks / dish.ly)
 
 Scope: this repository, on branch `security-hardening`, reviewed 25 Nov 2026.
 Nothing was pushed, deployed or published. Every change is a normal git

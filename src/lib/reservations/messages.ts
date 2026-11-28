@@ -148,7 +148,7 @@ export async function deliverGuestMessage(messageId: string) {
         to: message.toPhone.replace(/\D/g, ""),
         type: "template",
         template: {
-          name: process.env.WHATSAPP_TEMPLATE || "mezbaan_guest_update",
+          name: process.env.WHATSAPP_TEMPLATE || "dishly_guest_update",
           language: { code: process.env.WHATSAPP_TEMPLATE_LANG || "en" },
           components: [
             {

@@ -1,4 +1,4 @@
-// Mezbaan: the smart host stand. See docs/RESERVATIONS.md for how the pieces fit.
+// dish.ly: the smart host stand. See docs/RESERVATIONS.md for how the pieces fit.
 
 generator client {
   provider = "prisma-client-js"

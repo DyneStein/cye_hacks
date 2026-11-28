@@ -1,8 +1,8 @@
 {
-  "name": "mezbaan",
+  "name": "dishly",
   "version": "1.0.0",
   "private": true,
-  "description": "Mezbaan: a smart host stand for restaurants. Live floor, no double booking, waiting list, no-show protection.",
+  "description": "dish.ly: a smart host stand for restaurants. Live floor, no double booking, waiting list, no-show protection.",
   "scripts": {
     "dev": "next dev",
     "build": "prisma generate && next build",

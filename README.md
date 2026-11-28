@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="docs/media/demo-landing-3d.mp4"><img src="docs/media/demo-landing-3d.gif" alt="The Mezbaan landing page: a live 3D restaurant the camera walks through as you scroll, ending in a top-down view that becomes the host stand" width="100%" /></a>
+<a href="docs/media/demo-landing-3d.mp4"><img src="docs/media/demo-landing-3d.gif" alt="The dish.ly landing page: a live 3D restaurant the camera walks through as you scroll, ending in a top-down view that becomes the host stand" width="100%" /></a>
 
 <sub>The landing page: a live 3D restaurant. Scroll and the camera walks through a service, then rises until the room becomes the host stand. Click for the full-quality video.</sub>
 
-# Mezbaan
+# dish.ly
 
 **The front-of-house platform for restaurants: the door, the floor and the table on one screen.**
 
@@ -24,7 +24,7 @@ Capital Youth Expo 2026 · Innovation Sprint · Track: Open Innovation
 
 ---
 
-Mezbaan (Urdu for "host") is an operating system for restaurant front of
+dish.ly is an operating system for restaurant front of
 house. It shows the live room, takes bookings that can never clash, runs a
 waiting list on the guest's own phone, learns how long tables take to turn,
 and puts no-show tables back on sale by itself.
@@ -50,7 +50,7 @@ window (17 to 28 November 2026).
 
 - [The problem](#the-problem)
 - [See it in action](#see-it-in-action)
-- [What Mezbaan does](#what-mezbaan-does)
+- [What dish.ly does](#what-dishly-does)
 - [Screens](#screens)
 - [How it fits together](#how-it-fits-together)
 - [Demo credentials](#demo-credentials)
@@ -98,7 +98,7 @@ evening forward to see tonight before it happens, then switch to the timeline.
   </tr>
 </table>
 
-## What Mezbaan does
+## What dish.ly does
 
 | For | What |
 |---|---|
@@ -249,8 +249,8 @@ busy evening in progress.
 
 | Role | Email | Password |
 |---|---|---|
-| Owner (everything) | `owner@mezbaan.demo` | `demo1234` |
-| Host (host screen only) | `host@mezbaan.demo` | `demo1234` |
+| Owner (everything) | `owner@dishly.demo` | `demo1234` |
+| Host (host screen only) | `host@dishly.demo` | `demo1234` |
 
 The sign-in page also has one-tap Owner and Host demo buttons.
 Guest pages: `/r/saffron-courtyard/reserve` and `/r/saffron-courtyard/waitlist`.
@@ -281,11 +281,11 @@ npm run typecheck && npm run lint
 End-to-end (Playwright, against a running server and a local test database):
 
 ```bash
-createdb mezbaan_test
-DATABASE_URL=postgresql://postgres@127.0.0.1:5432/mezbaan_test npx prisma migrate deploy
+createdb dishly_test
+DATABASE_URL=postgresql://postgres@127.0.0.1:5432/dishly_test npx prisma migrate deploy
 npm run build
-AUTH_SECRET=$(openssl rand -hex 32) DATABASE_URL=postgresql://postgres@127.0.0.1:5432/mezbaan_test npx next start -p 3100 &
-E2E_DATABASE_URL=postgresql://postgres@127.0.0.1:5432/mezbaan_test npm run test:e2e
+AUTH_SECRET=$(openssl rand -hex 32) DATABASE_URL=postgresql://postgres@127.0.0.1:5432/dishly_test npx next start -p 3100 &
+E2E_DATABASE_URL=postgresql://postgres@127.0.0.1:5432/dishly_test npm run test:e2e
 ```
 
 The nine e2e tests cover: seating a booking, a walk-in and a pushed-together

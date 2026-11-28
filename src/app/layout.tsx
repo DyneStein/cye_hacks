@@ -6,7 +6,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"], display: "swap", variable: "--font-inter" });
 
 export const metadata: Metadata = {
-  title: "Mezbaan · Front-of-house platform for restaurants",
+  title: "dish.ly · Front-of-house platform for restaurants",
   description:
     "Live floor, no double booking, a waiting list guests join from their phone, and no-show protection for restaurants.",
 };

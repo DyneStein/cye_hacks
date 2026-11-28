@@ -12,20 +12,20 @@ it this short.
 
 | Time | Screen | Say |
 |---|---|---|
-| 0:00 to 0:12 | A busy restaurant door (photo), then cut to the Mezbaan landing page | "Friday night, Islamabad. A booking app, a chat group and a POS, and none of them knows which table frees up next." |
-| 0:12 to 0:30 | Sign in as Host (one tap). The room appears: tables in green, tangerine, navy, grey | "This is Mezbaan. The whole room, live. Green is free, tangerine is eating, the solid one asked for the bill, navy is reserved, grey is being cleaned." |
-| 0:30 to 0:45 | Tap a tangerine table: the "free around 9:10, from when they ordered" estimate | "Every table knows roughly when it frees up. Mezbaan learned that from this restaurant's own meals, and it gets sharper as the meal moves along." |
+| 0:00 to 0:12 | A busy restaurant door (photo), then cut to the dish.ly landing page | "Friday night, Islamabad. A booking app, a chat group and a POS, and none of them knows which table frees up next." |
+| 0:12 to 0:30 | Sign in as Host (one tap). The room appears: tables in green, tangerine, navy, grey | "This is dish.ly. The whole room, live. Green is free, tangerine is eating, the solid one asked for the bill, navy is reserved, grey is being cleaned." |
+| 0:30 to 0:45 | Tap a tangerine table: the "free around 9:10, from when they ordered" estimate | "Every table knows roughly when it frees up. dish.ly learned that from this restaurant's own meals, and it gets sharper as the meal moves along." |
 | 0:45 to 1:00 | Walk-in: tap 7, Pick on floor, tap two tables, Seat | "A family of seven walks in. No table fits, so the host pushes two together. Two taps." |
 | 1:00 to 1:20 | Phone frame: guest joins the waiting list from the QR page; back on the host screen, drag them onto a table | "Busy? Guests join the waiting list from their phone and wait in the car. When a table is ready, they get a WhatsApp." |
 | 1:20 to 1:35 | Guest booking page on a phone, pick time, confirm, code appears | "Online booking needs a WhatsApp number, nothing else. And two people can never get the same table: the database itself refuses it." |
-| 1:35 to 1:50 | Drag the time slider forward on the room; then Insights page | "Slide forward to see tonight before it happens. And the owner sees what no-shows cost and what Mezbaan won back." |
-| 1:50 to 2:00 | Landing page with the live URL | "Mezbaan. Fill every table. Try it at [URL]." |
+| 1:35 to 1:50 | Drag the time slider forward on the room; then Insights page | "Slide forward to see tonight before it happens. And the owner sees what no-shows cost and what dish.ly won back." |
+| 1:50 to 2:00 | Landing page with the live URL | "dish.ly. Fill every table. Try it at [URL]." |
 
 ## Slide deck (10 slides, 20 minute presentation)
 
 Leave about 12 minutes for slides and 6 for a live demo, then Q&A.
 
-1. **Title.** Mezbaan: the smart host stand. Track: Open Innovation. Team
+1. **Title.** dish.ly: the smart host stand. Track: Open Innovation. Team
    names. One photo of a crowded restaurant door.
 2. **The problem** (Impact). Disconnected tools. Three pains with a face on
    each: families walk away from a "45 minute" guess; two bookings on one
@@ -76,4 +76,4 @@ Leave about 12 minutes for slides and 6 for a live demo, then Q&A.
   from old bookings, and guests can be forgotten on request. CCTV sends counts,
   never images.
 - **What stops a competitor copying it?** The floor data each restaurant builds
-  up (turn times, guest history) makes Mezbaan better the longer it runs there.
+  up (turn times, guest history) makes dish.ly better the longer it runs there.

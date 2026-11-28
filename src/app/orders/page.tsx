@@ -6,7 +6,7 @@ import { Wordmark } from "@/components/Brand";
 import OrdersBoard from "./OrdersBoard";
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "Orders · Mezbaan" };
+export const metadata: Metadata = { title: "Orders · dish.ly" };
 
 export default async function OrdersPage() {
   const session = await requireStaffPage();

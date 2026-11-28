@@ -2,7 +2,7 @@
 # with btree_gist); paste its connection string as DATABASE_URL.
 services:
   - type: web
-    name: mezbaan
+    name: dishly
     runtime: node
     plan: free
     region: singapore

@@ -25,7 +25,7 @@ const BEATS = [
   {
     kicker: "Honest waits",
     title: "The wait you quote is the wait they get.",
-    body: "Mezbaan learns how long meals take in your restaurant, so the host knows when every table will be free.",
+    body: "dish.ly learns how long meals take in your restaurant, so the host knows when every table will be free.",
   },
   {
     kicker: "One screen",
@@ -184,7 +184,7 @@ export default function HeroStage({ demoSlug }: { demoSlug: string | null }) {
 
         <header className="absolute inset-x-0 top-0 z-20">
           <div className="mx-auto flex w-full max-w-7xl items-center justify-between gap-4 px-5 py-5 sm:px-8">
-            <Link href="/" aria-label="Mezbaan home">
+            <Link href="/" aria-label="dish.ly home">
               <Wordmark className="text-lg text-white" onDark />
             </Link>
             <Link
@@ -207,7 +207,7 @@ export default function HeroStage({ demoSlug }: { demoSlug: string | null }) {
               Fill every table.
             </h1>
             <p className="mt-5 max-w-md text-base text-pretty text-white/75 sm:text-lg">
-              Mezbaan runs the door, the floor and the table from one live screen. Guests need
+              dish.ly runs the door, the floor and the table from one live screen. Guests need
               nothing but their phone.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">

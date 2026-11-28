@@ -23,7 +23,7 @@ export default function CopyLinks({
     }
   }
   return (
-    <div className="grid gap-3 md:grid-cols-2">
+    <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
       {[
         {
           path: bookingPath,
@@ -34,7 +34,7 @@ export default function CopyLinks({
       ].map((l) => (
         <div
           key={l.path}
-          className="flex items-center gap-3 rounded-2xl bg-panel p-3 ring-1 ring-gray-5"
+          className="flex min-w-0 items-center gap-3 rounded-xl bg-panel p-3 ring-1 ring-gray-5"
         >
           <div className="min-w-0 flex-1">
             <p className="text-sm font-bold text-gray-12">{l.title}</p>

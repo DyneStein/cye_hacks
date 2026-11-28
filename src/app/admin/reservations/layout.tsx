@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import ReservationTabs from "@/components/admin/reservations/ReservationTabs";
 
 /**
@@ -11,18 +12,18 @@ export default function ReservationsLayout({ children }: { children: React.React
     <div className="-m-4 min-h-full bg-background p-4 md:-m-8 md:p-8">
       <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
         <div>
-          <p className="text-xs font-bold tracking-[0.18em] text-tangerine-11 uppercase">
+          <p className="text-xs font-semibold tracking-wider text-brand-8 uppercase">
             Reservations
           </p>
-          <h1 className="text-3xl font-black tracking-tight text-gray-12 uppercase">
+          <h1 className="text-2xl font-semibold tracking-tight text-gray-12 md:text-3xl">
             Tables & bookings
           </h1>
         </div>
         <Link
           href="/floor"
-          className="flex min-h-10 items-center rounded-xl bg-tangerine-9 px-4 text-sm font-bold text-on-tangerine hover:bg-tangerine-10"
+          className="flex min-h-10 items-center rounded-lg bg-brand-9 px-4 text-sm font-semibold text-white shadow-sm hover:bg-brand-10"
         >
-          Open the host screen →
+          Open the host screen <ArrowRight className="ml-1.5 size-4" aria-hidden="true" />
         </Link>
       </div>
       <ReservationTabs />

@@ -15,7 +15,8 @@ export default async function QrPage() {
   const byName = new Intl.Collator(undefined, { numeric: true });
   tables.sort((a, b) => byName.compare(a.area, b.area) || byName.compare(a.name, b.name));
   const origin = appOrigin();
-  const make = (url: string) => QRCode.toDataURL(url, { margin: 1, width: 360, errorCorrectionLevel: "M" });
+  const make = (url: string) =>
+    QRCode.toDataURL(url, { margin: 1, width: 360, errorCorrectionLevel: "M" });
   const cards = await Promise.all([
     ...tables.map(async (t) => ({
       key: t.id,
@@ -38,17 +39,24 @@ export default async function QrPage() {
       <div className="rounded-2xl bg-panel p-5 ring-1 ring-gray-5 print:hidden">
         <h2 className="text-lg font-bold">QR codes</h2>
         <p className="text-sm text-gray-11">
-          Print this page (Ctrl+P) and put each code on its table. The code is private to the
-          table: it only lets a guest order for that table. Links use {origin}; set{" "}
+          Print this page (Ctrl+P) and put each code on its table. The code is private to the table:
+          it only lets a guest order for that table. Links use {origin}; set{" "}
           <code>NEXT_PUBLIC_APP_URL</code> to your live address before printing.
         </p>
       </div>
       <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 print:grid-cols-3">
         {cards.map((c) => (
-          <li key={c.key} className="break-inside-avoid rounded-2xl bg-white p-3 text-center ring-1 ring-gray-5">
+          <li
+            key={c.key}
+            className="break-inside-avoid rounded-2xl bg-white p-3 text-center ring-1 ring-gray-5"
+          >
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={c.img} alt={`QR code for ${c.title}`} className="mx-auto w-full max-w-[180px]" />
-            <p className="mt-1 text-xl font-black text-[#13296e]">{c.title}</p>
+            <img
+              src={c.img}
+              alt={`QR code for ${c.title}`}
+              className="mx-auto w-full max-w-[180px]"
+            />
+            <p className="mt-1 text-xl font-bold text-[#13296e]">{c.title}</p>
             <p className="text-xs text-gray-11">{c.sub}</p>
           </li>
         ))}

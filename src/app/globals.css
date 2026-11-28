@@ -1,7 +1,8 @@
 @import "tailwindcss";
 
 /*
- * Mezbaan's colours: Navy, Sand and Tangerine. Every role is a 12-step scale:
+ * Mezbaan's colours: Navy on cool neutral greys, with Tangerine kept for accents
+ * and live table states. Every role is a 12-step scale:
  *   1-2 backgrounds, 3-5 tinted fills, 6-8 borders, 9-10 solids,
  *   11 readable coloured text, 12 strongest text.
  * Screens use role classes only (bg-gray-3, text-brand-11, border-danger-6).
@@ -9,46 +10,46 @@
 :root {
   color-scheme: light;
 
-  --gray-1: #fffcf4;
-  --gray-2: #fdf4e1;
-  --gray-3: #f9e9c8;
-  --gray-4: #f4dfb5;
-  --gray-5: #efd49f;
-  --gray-6: #e4c285;
-  --gray-7: #d3ab68;
-  --gray-8: #b88f4d;
-  --gray-9: #8f7247;
-  --gray-10: #7c6240;
-  --gray-11: #33467d;
-  --gray-12: #102257;
+  --gray-1: #fcfcfd;
+  --gray-2: #f8f9fb;
+  --gray-3: #f1f3f6;
+  --gray-4: #e9ecf1;
+  --gray-5: #e1e5eb;
+  --gray-6: #d5dae2;
+  --gray-7: #c2c8d2;
+  --gray-8: #9aa3b2;
+  --gray-9: #6b7486;
+  --gray-10: #5d6577;
+  --gray-11: #4a5468;
+  --gray-12: #0f172a;
 
-  --brand-1: #f4f7ff;
-  --brand-2: #e9efff;
-  --brand-3: #dbe4fc;
-  --brand-4: #c9d6f8;
-  --brand-5: #b4c5f2;
-  --brand-6: #98aeea;
-  --brand-7: #7491dc;
-  --brand-8: #4f6fc6;
-  --brand-9: #13296e;
-  --brand-10: #1c3a92;
-  --brand-11: #b35300;
-  --brand-12: #102257;
+  --brand-1: #f6f8ff;
+  --brand-2: #edf1fe;
+  --brand-3: #e0e7fd;
+  --brand-4: #d0dafb;
+  --brand-5: #bccaf6;
+  --brand-6: #a3b4ee;
+  --brand-7: #8296e2;
+  --brand-8: #5a72d3;
+  --brand-9: #1b2f73;
+  --brand-10: #24398a;
+  --brand-11: #c2410c;
+  --brand-12: #0f172a;
 
-  --tangerine-1: #fffaf2;
-  --tangerine-2: #fff1de;
-  --tangerine-3: #ffe2bd;
-  --tangerine-4: #ffd29a;
-  --tangerine-5: #ffbe6f;
-  --tangerine-6: #ffa84a;
-  --tangerine-7: #ff9a2e;
-  --tangerine-8: #ff8a00;
-  --tangerine-9: #ff8a00;
-  --tangerine-10: #f07800;
-  --tangerine-11: #b35300;
-  --tangerine-12: #5a2a00;
-  --on-tangerine: #102257;
-  --sand: #efd49f;
+  --tangerine-1: #fffcfa;
+  --tangerine-2: #fff6ed;
+  --tangerine-3: #ffedd8;
+  --tangerine-4: #ffdfbd;
+  --tangerine-5: #fecf9f;
+  --tangerine-6: #fbbd80;
+  --tangerine-7: #f4a35e;
+  --tangerine-8: #ec8a3c;
+  --tangerine-9: #ea6a12;
+  --tangerine-10: #d85d0b;
+  --tangerine-11: #c2410c;
+  --tangerine-12: #5a2410;
+  --on-tangerine: #ffffff;
+  --sand: #ffffff;
 
   --success-1: #fbfefd;
   --success-2: #f4fbf7;
@@ -102,12 +103,12 @@
   --info-11: #0d74ce;
   --info-12: #113264;
 
-  --background: #f7e3b8;
-  --panel: #fffaf0;
+  --background: #f4f6f9;
+  --panel: #ffffff;
   --field: #ffffff;
 
   --font-sans:
-    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
 }
 
@@ -208,15 +209,24 @@ body {
   background: var(--background);
   color: var(--gray-12);
   font-family: var(--font-sans);
+  font-feature-settings: "cv11", "ss01";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Times, counts and money line up in columns. */
+.tabular,
+time {
+  font-variant-numeric: tabular-nums;
 }
 
 ::selection {
-  background: var(--tangerine-5);
+  background: var(--brand-4);
   color: var(--gray-12);
 }
 
 :focus-visible {
-  outline: 2px solid var(--tangerine-8);
+  outline: 2px solid var(--brand-8);
   outline-offset: 2px;
 }
 

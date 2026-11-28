@@ -588,16 +588,12 @@ function TableGlyph({
         </g>
       )}
       {look.icon === "clean" && (
-        <text
-          x={w - 9}
-          y={14}
-          textAnchor="middle"
-          fontSize={12}
+        <path
+          transform={`translate(${w - 9} 10)`}
+          d="M0 -5 L1.2 -1.2 L5 0 L1.2 1.2 L0 5 L-1.2 1.2 L-5 0 L-1.2 -1.2 Z"
           fill="var(--gray-11)"
           aria-hidden="true"
-        >
-          ✦
-        </text>
+        />
       )}
       {look.badge && (
         <g transform={`translate(${w - 2} -2)`} aria-hidden="true">

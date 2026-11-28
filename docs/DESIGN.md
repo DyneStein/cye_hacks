@@ -16,8 +16,8 @@ restaurant with 14 tables.
 | Family hall | F-01, F-02 (6, min 3), F-03 (8, min 4), F-04, F-05 (4, group B), F-06 (10, min 6) | |
 | Rooftop | R-01 (4) | |
 
-The look is the Navy / Sand / Tangerine palette (`src/app/globals.css`): navy for commitments and primary actions, tangerine
-(navy's complement) for anything that needs attention, sand for warmth.
+The look is navy on cool neutral greys (`src/app/globals.css`): navy for commitments and primary actions, tangerine
+(navy's complement) for anything that needs attention, and white panels for everything else. Type is Inter.
 
 ---
 

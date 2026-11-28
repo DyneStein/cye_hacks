@@ -469,7 +469,7 @@ export default function FloorPlanEditor({
         <aside className="space-y-3 rounded-2xl bg-panel p-4 ring-1 ring-gray-5">
           {selTable && selPlaced ? (
             <>
-              <p className="text-lg font-black text-gray-12">
+              <p className="text-lg font-bold text-gray-12">
                 {selTable.name}{" "}
                 <span className="text-sm font-semibold text-gray-11">· {selTable.seats} seats</span>
               </p>
@@ -523,7 +523,7 @@ export default function FloorPlanEditor({
             </>
           ) : selFixture ? (
             <>
-              <p className="text-lg font-black text-gray-12">
+              <p className="text-lg font-bold text-gray-12">
                 {PALETTE.find((p) => p.kind === selFixture.kind)?.label}
               </p>
               <SizeControls w={selFixture.w} h={selFixture.h} onResize={resize} onTurn={turn} />

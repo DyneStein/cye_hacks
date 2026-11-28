@@ -108,7 +108,7 @@ export default function GuestProfile({
         <div className="space-y-4">
           <section className="space-y-3 rounded-2xl bg-panel p-4 ring-1 ring-gray-5">
             <div>
-              <h2 className="flex items-center gap-2 text-xl font-black text-gray-12">
+              <h2 className="flex items-center gap-2 text-xl font-bold text-gray-12">
                 {g.vip && <Star className="size-5 text-tangerine-10" />} {g.name}
               </h2>
               <p className="text-sm text-gray-11">
@@ -149,7 +149,7 @@ export default function GuestProfile({
                 ],
               ].map(([label, value]) => (
                 <div key={label as string} className="rounded-xl bg-gray-3 py-2">
-                  <p className="truncate px-1 text-sm font-black text-gray-12 tabular-nums">
+                  <p className="truncate px-1 text-sm font-bold text-gray-12 tabular-nums">
                     {value}
                   </p>
                   <p className="text-[11px] text-gray-11">{label}</p>

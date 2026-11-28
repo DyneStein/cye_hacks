@@ -194,7 +194,7 @@ export function TableCard({
           W
         </span>
       )}
-      <span className={cn("text-sm leading-tight font-black sm:text-base", dim)}>
+      <span className={cn("text-sm leading-tight font-bold sm:text-base", dim)}>
         {t.name.replace(/^Table\s+/i, "")}
       </span>
       <span

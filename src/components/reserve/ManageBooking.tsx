@@ -96,7 +96,7 @@ export default function ManageBooking({
                   <p className="text-xs font-bold tracking-widest text-gray-11 uppercase">
                     Booking
                   </p>
-                  <p className="font-mono text-2xl font-black tracking-[0.15em] text-gray-12">
+                  <p className="font-mono text-2xl font-bold tracking-[0.15em] text-gray-12">
                     {booking.code}
                   </p>
                 </div>

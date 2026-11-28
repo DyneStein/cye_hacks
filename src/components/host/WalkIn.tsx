@@ -112,7 +112,7 @@ export function WalkInDialog({
             <button
               key={n}
               onClick={() => setParty(n)}
-              className="flex aspect-square items-center justify-center rounded-2xl bg-gray-3 text-2xl font-black text-gray-12 hover:bg-brand-3 hover:text-brand-12 active:scale-95"
+              className="flex aspect-square items-center justify-center rounded-2xl bg-gray-3 text-2xl font-bold text-gray-12 hover:bg-brand-3 hover:text-brand-12 active:scale-95"
             >
               {n}
             </button>
@@ -152,7 +152,7 @@ export function WalkInDialog({
                           : "bg-tangerine-2 ring-tangerine-6",
                       )}
                     >
-                      <span className="text-lg font-black text-gray-12">{t.name}</span>
+                      <span className="text-lg font-bold text-gray-12">{t.name}</span>
                       <span className="text-xs text-gray-11">
                         {t.seats} seats · {t.area}
                       </span>

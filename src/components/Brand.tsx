@@ -14,12 +14,12 @@ export function LogoMark({ className }: { className?: string }) {
   );
 }
 
-export function Wordmark({ className }: { className?: string }) {
+export function Wordmark({ className, onDark = false }: { className?: string; onDark?: boolean }) {
   return (
     <span className={cn("inline-flex items-center gap-2 font-semibold tracking-tight", className)}>
-      <LogoMark className="h-7 w-7" />
+      <LogoMark className={cn("h-7 w-7", onDark && "ring-1 ring-white/20 rounded-lg")} />
       <span>
-        Mez<span className="text-brand-11">baan</span>
+        Mez<span className={onDark ? "text-tangerine-7" : "text-tangerine-10"}>baan</span>
       </span>
     </span>
   );

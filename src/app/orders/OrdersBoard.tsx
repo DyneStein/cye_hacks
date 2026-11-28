@@ -46,9 +46,16 @@ export default function OrdersBoard() {
   return (
     <main className="mx-auto w-full max-w-5xl flex-1 space-y-6 p-4">
       {empty && (
-        <p className="rounded-2xl bg-panel p-8 text-center text-gray-11 ring-1 ring-gray-5">
-          Nothing waiting. New orders from the table QR codes appear here by themselves.
-        </p>
+        <div className="flex flex-col items-center rounded-xl border border-dashed border-gray-6 bg-panel px-6 py-16 text-center">
+          <span className="flex h-12 w-12 items-center justify-center rounded-full bg-brand-3 text-brand-9">
+            <ChefHat className="size-6" aria-hidden="true" />
+          </span>
+          <p className="mt-4 font-semibold text-gray-12">No orders waiting</p>
+          <p className="mt-1 max-w-sm text-sm text-gray-11">
+            Orders placed from the table QR codes, and calls for the bill or a waiter, appear here
+            by themselves.
+          </p>
+        </div>
       )}
       {data.requests.length > 0 && (
         <section aria-label="Calls from tables">
@@ -59,7 +66,11 @@ export default function OrdersBoard() {
                 key={r.id}
                 className="flex items-center gap-3 rounded-2xl bg-tangerine-3 p-3 ring-1 ring-tangerine-7"
               >
-                {r.type === "BILL" ? <Receipt className="size-5" /> : <BellRing className="size-5" />}
+                {r.type === "BILL" ? (
+                  <Receipt className="size-5" />
+                ) : (
+                  <BellRing className="size-5" />
+                )}
                 <span className="flex-1 font-semibold">
                   {r.table.name}: {r.type === "BILL" ? "wants the bill" : "needs a waiter"}
                   <span className="block text-xs font-normal text-gray-11">{ago(r.createdAt)}</span>
@@ -82,7 +93,7 @@ export default function OrdersBoard() {
             {data.orders.map((o) => (
               <li key={o.id} className="rounded-2xl bg-panel p-4 ring-1 ring-gray-5">
                 <div className="flex items-baseline justify-between">
-                  <p className="text-lg font-black">{o.table.name}</p>
+                  <p className="text-lg font-bold">{o.table.name}</p>
                   <p className="text-xs text-gray-11">
                     {ago(o.createdAt)} · {formatMoney(o.totalCents, data.currency)}
                   </p>

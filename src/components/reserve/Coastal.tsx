@@ -1,10 +1,10 @@
-import type { ReactNode } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import { X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 /**
- * Shared pieces of the guest booking pages, all in the Navy / Sand /
- * Tangerine palette (globals.css).
+ * Shared pieces of the guest booking pages, in Mezbaan's navy and neutral
+ * palette (globals.css).
  */
 
 export function CoastalShell({ children, className }: { children: ReactNode; className?: string }) {
@@ -16,8 +16,8 @@ export function CoastalShell({ children, className }: { children: ReactNode; cla
 }
 
 /**
- * Sand sky, a tangerine sun setting into navy waves: the restaurant's name
- * set big and heavy over it. Pure SVG, no image request, no motion.
+ * Deep navy band with the restaurant's name in white, a faint dot grid and
+ * a warm glow behind it. Pure CSS and SVG: no image request, no motion.
  */
 export function WaveHeader({
   eyebrow,
@@ -36,29 +36,33 @@ export function WaveHeader({
   children?: ReactNode;
 }) {
   return (
-    <header className="relative overflow-hidden bg-sand text-gray-12 dark:bg-gray-3">
-      <svg
+    <header
+      className="relative overflow-hidden bg-brand-9 text-white"
+      style={
+        {
+          // Text inside the band reads light, whatever class it carries.
+          "--gray-12": "#ffffff",
+          "--gray-11": "rgb(255 255 255 / 0.78)",
+        } as CSSProperties
+      }
+    >
+      <div
         aria-hidden="true"
-        viewBox="0 0 400 160"
-        preserveAspectRatio="xMidYMax slice"
-        className={cn("absolute inset-x-0 bottom-0 w-full", compact ? "h-16" : "h-28")}
-      >
-        <circle cx="300" cy="104" r="44" className="fill-tangerine-9" />
-        <path
-          d="M0 104 C 50 88, 90 120, 140 104 S 230 88, 280 104 S 360 120, 400 100 L400 160 L0 160Z"
-          className="fill-brand-9 dark:fill-brand-5"
-        />
-        <path
-          d="M0 128 C 60 114, 100 142, 160 126 S 260 112, 310 128 S 370 140, 400 124 L400 160 L0 160Z"
-          className="fill-brand-10 opacity-90 dark:fill-brand-4"
-        />
-        <path
-          d="M30 118 h18 M200 116 h26 M120 140 h14 M330 138 h22"
-          className="stroke-white/40"
-          strokeWidth="2"
-          strokeLinecap="round"
-        />
-      </svg>
+        className="absolute inset-0 opacity-[0.12]"
+        style={{
+          backgroundImage: "radial-gradient(rgb(255 255 255) 1px, transparent 1px)",
+          backgroundSize: "18px 18px",
+          maskImage: "linear-gradient(to bottom, black, transparent 85%)",
+        }}
+      />
+      <div
+        aria-hidden="true"
+        className="absolute -top-24 right-[-10%] h-72 w-72 rounded-full bg-tangerine-9 opacity-25 blur-3xl"
+      />
+      <div
+        aria-hidden="true"
+        className="absolute -bottom-32 left-[-10%] h-72 w-96 rounded-full bg-brand-7 opacity-30 blur-3xl"
+      />
       {art}
       <div
         className={cn(
@@ -71,16 +75,16 @@ export function WaveHeader({
             // eslint-disable-next-line @next/next/no-img-element
             <img src={logoUrl} alt="" className="h-8 w-8 rounded-lg object-cover" />
           ) : (
-            <span aria-hidden="true" className="h-2.5 w-2.5 rounded-full bg-tangerine-9" />
+            <span aria-hidden="true" className="h-2 w-2 rounded-full bg-tangerine-8" />
           )}
           {eyebrow && (
-            <p className="text-xs font-bold tracking-[0.18em] text-gray-12 uppercase">{eyebrow}</p>
+            <p className="text-xs font-semibold tracking-wider text-gray-11 uppercase">{eyebrow}</p>
           )}
         </div>
         <h1
           className={cn(
-            "mt-3 leading-[0.9] font-black tracking-tight text-balance text-gray-12 uppercase",
-            compact ? "text-3xl" : "text-5xl",
+            "mt-3 leading-[1.05] font-semibold tracking-tight text-balance text-gray-12",
+            compact ? "text-3xl" : "text-4xl sm:text-5xl",
           )}
         >
           {title}
@@ -151,7 +155,12 @@ export function Panel({
   className?: string;
 }) {
   return (
-    <section className={cn("rounded-2xl bg-panel p-4 shadow-sm ring-1 ring-gray-5", className)}>
+    <section
+      className={cn(
+        "rounded-2xl bg-panel p-4 shadow-[0_1px_2px_rgb(15_23_42/0.04),0_4px_16px_-4px_rgb(15_23_42/0.08)] ring-1 ring-gray-5 sm:p-5",
+        className,
+      )}
+    >
       {title && <h2 className="mb-3 text-sm font-bold text-gray-12">{title}</h2>}
       {children}
     </section>

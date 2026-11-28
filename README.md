@@ -2,7 +2,8 @@
 
 **Capital Youth Expo 2026 · Innovation Sprint · Track: Open Innovation**
 
-Mezbaan (Urdu for "host") is the screen at a restaurant's door. It shows the
+Mezbaan (Urdu for "host") is an operating system for restaurant front of
+house: one platform for the door, the floor and the table. It shows the
 live room, takes bookings that can never clash, runs a waiting list on the
 guest's own phone, learns how long tables take to turn, and puts no-show
 tables back on sale by itself.
@@ -16,11 +17,12 @@ window (17 to 28 November 2026).
 
 ## The problem
 
-Family restaurants in Pakistan run Friday nights on a register and a pen.
-The host can't see which tables are about to free up, so families are told
-"45 minutes" and walk away. Phone bookings get written twice for the same
+Restaurants run front of house on disconnected tools: a booking app here, a
+chat group for the waiting list, a POS that only knows about bills. None of
+them knows the floor. The host can't see which tables are about to free up,
+so families are told "45 minutes" and walk away. Two channels book the same
 table. A family that doesn't show holds a table for an hour while walk-ins
-are turned away. Generic booking widgets know bookings, not the floor.
+are turned away.
 
 ## What Mezbaan does
 

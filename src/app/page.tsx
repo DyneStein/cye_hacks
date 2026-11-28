@@ -71,10 +71,9 @@ export default async function Home() {
               Fill every table. Turn away nobody you could have seated.
             </h1>
             <p className="mt-4 max-w-xl text-lg text-gray-11">
-              Restaurants in Pakistan still run Friday nights on a register and a pen. Mezbaan
-              gives the person at the door a live view of the room, bookings that can&apos;t
-              clash, a waiting list on the guest&apos;s phone, and no-shows that release
-              themselves.
+              One platform for restaurant front of house: a live view of the room,
+              bookings that can&apos;t clash, a waiting list and table ordering on the guest&apos;s
+              phone, and no-shows that release themselves.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link

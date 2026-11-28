@@ -12,7 +12,7 @@ it this short.
 
 | Time | Screen | Say |
 |---|---|---|
-| 0:00 to 0:12 | A real register and pen at a restaurant door (photo), then cut to the Mezbaan landing page | "Friday night, Islamabad. The host has a register, a pen and a queue of families. Nobody knows which table frees up next." |
+| 0:00 to 0:12 | A busy restaurant door (photo), then cut to the Mezbaan landing page | "Friday night, Islamabad. A booking app, a chat group and a POS, and none of them knows which table frees up next." |
 | 0:12 to 0:30 | Sign in as Host (one tap). The room appears: tables in green, tangerine, navy, grey | "This is Mezbaan. The whole room, live. Green is free, tangerine is eating, the solid one asked for the bill, navy is reserved, grey is being cleaned." |
 | 0:30 to 0:45 | Tap a tangerine table: the "free around 9:10, from when they ordered" estimate | "Every table knows roughly when it frees up. Mezbaan learned that from this restaurant's own meals, and it gets sharper as the meal moves along." |
 | 0:45 to 1:00 | Walk-in: tap 7, Pick on floor, tap two tables, Seat | "A family of seven walks in. No table fits, so the host pushes two together. Two taps." |
@@ -27,7 +27,7 @@ Leave about 12 minutes for slides and 6 for a live demo, then Q&A.
 
 1. **Title.** Mezbaan: the smart host stand. Track: Open Innovation. Team
    names. One photo of a crowded restaurant door.
-2. **The problem** (Impact). The register and pen. Three pains with a face on
+2. **The problem** (Impact). Disconnected tools. Three pains with a face on
    each: families walk away from a "45 minute" guess; two bookings on one
    table; a no-show holds a table for an hour on the busiest night.
 3. **Who it's for** (Viability). Small and medium family restaurants in

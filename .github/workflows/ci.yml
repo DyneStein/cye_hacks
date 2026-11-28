@@ -13,13 +13,13 @@ jobs:
         env:
           POSTGRES_USER: postgres
           POSTGRES_PASSWORD: postgres
-          POSTGRES_DB: mezbaan_test
+          POSTGRES_DB: dishly_test
         ports: ["5432:5432"]
         options: >-
           --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
     env:
-      DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/mezbaan_test
-      E2E_DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/mezbaan_test
+      DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/dishly_test
+      E2E_DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/dishly_test
       AUTH_SECRET: ci-only-secret-0123456789abcdef0123456789abcdef
       NEXT_TELEMETRY_DISABLED: "1"
     steps:

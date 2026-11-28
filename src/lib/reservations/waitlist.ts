@@ -211,7 +211,7 @@ export async function notifyWaitlistEntry(input: {
   await logAudit({
     restaurantId: restaurant.id,
     actorId: input.actor?.id ?? null,
-    actorName: input.actor?.name ?? "Mezbaan",
+    actorName: input.actor?.name ?? "dish.ly",
     action: "waitlist.notified",
     detail: `${entry.customerName} · ${names.map((n) => n.name).join(" + ")}`,
   });
@@ -287,7 +287,7 @@ export async function offerFreeTables(restaurantId: string, onlyTableId?: string
     await logAudit({
       restaurantId,
       actorId: null,
-      actorName: "Mezbaan",
+      actorName: "dish.ly",
       action: "waitlist.notified",
       detail: `${c.entry.customerName} · ${c.table.name}`,
     });

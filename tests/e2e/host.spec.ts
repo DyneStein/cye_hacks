@@ -37,7 +37,7 @@ async function seedRestaurant(page: Page) {
       bookingClosesAt: "23:30",
     },
   });
-  const email = `host-${suffix}@qa.mezbaan.test`;
+  const email = `host-${suffix}@qa.dishly.test`;
   await db.staffUser.create({
     data: {
       restaurantId: restaurant.id,
@@ -363,7 +363,7 @@ test("staff sign in from the login page and reach the host screen", async ({ pag
   const restaurant = await db.restaurant.create({
     data: { name: `Login QA ${suffix}`, slug: `login-qa-${suffix}`, timeZone: TZ },
   });
-  const email = `login-${suffix}@qa.mezbaan.test`;
+  const email = `login-${suffix}@qa.dishly.test`;
   await db.staffUser.create({
     data: {
       restaurantId: restaurant.id,
@@ -422,7 +422,7 @@ test("security: no session means no data, cross-site writes are refused, CSP is 
   const r = await db.restaurant.create({
     data: { name: `Role QA ${suffix}`, slug: `role-qa-${suffix}`, timeZone: TZ },
   });
-  const email = `role-${suffix}@qa.mezbaan.test`;
+  const email = `role-${suffix}@qa.dishly.test`;
   await db.staffUser.create({
     data: {
       restaurantId: r.id,

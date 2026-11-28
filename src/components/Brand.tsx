@@ -1,6 +1,6 @@
 import { cn } from "@/lib/utils";
 
-/** Mezbaan's mark: a table seen from above, with the host's tangerine seat. */
+/** dish.ly's mark: a table seen from above, with the host's tangerine seat. */
 export function LogoMark({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 32 32" aria-hidden="true" className={cn("h-8 w-8", className)}>
@@ -19,7 +19,7 @@ export function Wordmark({ className, onDark = false }: { className?: string; on
     <span className={cn("inline-flex items-center gap-2 font-semibold tracking-tight", className)}>
       <LogoMark className={cn("h-7 w-7", onDark && "ring-1 ring-white/20 rounded-lg")} />
       <span>
-        Mez<span className={onDark ? "text-tangerine-7" : "text-tangerine-10"}>baan</span>
+        dish<span className={onDark ? "text-tangerine-7" : "text-tangerine-10"}>.ly</span>
       </span>
     </span>
   );

@@ -79,8 +79,8 @@ async function main() {
   });
   const passwordHash = bcrypt.hashSync(DEMO_PASSWORD, 10);
   for (const s of [
-    { email: "owner@mezbaan.demo", name: "Ayesha (Owner)", role: "OWNER" as const },
-    { email: "host@mezbaan.demo", name: "Bilal (Host)", role: "HOST" as const },
+    { email: "owner@dishly.demo", name: "Ayesha (Owner)", role: "OWNER" as const },
+    { email: "host@dishly.demo", name: "Bilal (Host)", role: "HOST" as const },
   ]) {
     await prisma.staffUser.upsert({
       where: { email: s.email },
@@ -539,7 +539,7 @@ async function main() {
   console.log(`Guest booking:  /r/${r.slug}/reserve`);
   console.log(`Waiting list:   /r/${r.slug}/waitlist`);
   console.log("Table QR codes: /admin/reservations/qr   Orders board: /orders");
-  console.log(`Host screen:    /floor   (owner@mezbaan.demo or host@mezbaan.demo / ${DEMO_PASSWORD})`);
+  console.log(`Host screen:    /floor   (owner@dishly.demo or host@dishly.demo / ${DEMO_PASSWORD})`);
 }
 
 main()

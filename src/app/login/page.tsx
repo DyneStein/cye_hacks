@@ -6,7 +6,7 @@ import { getStaffSession } from "@/lib/auth";
 import { Wordmark } from "@/components/Brand";
 import LoginForm from "./LoginForm";
 
-export const metadata: Metadata = { title: "Sign in · Mezbaan" };
+export const metadata: Metadata = { title: "Sign in · dish.ly" };
 export const dynamic = "force-dynamic";
 
 export default async function LoginPage() {

@@ -21,7 +21,7 @@ export default async function ReservePage({ params }: Params) {
   if (!restaurant) {
     return (
       <CoastalShell>
-        <WaveHeader eyebrow="Mezbaan" title="Link not found" compact />
+        <WaveHeader eyebrow="dish.ly" title="Link not found" compact />
         <div className="relative z-10 mx-auto -mt-10 w-full max-w-md px-4">
           <Panel>
             <p className="text-sm text-gray-11">

@@ -963,7 +963,7 @@ export async function markNoShow(input: {
   await logAudit({
     restaurantId: r.restaurantId,
     actorId: input.actor?.id ?? null,
-    actorName: input.actor?.name ?? "Mezbaan",
+    actorName: input.actor?.name ?? "dish.ly",
     action: input.system ? "reservation.released" : "reservation.no_show",
     detail: `${r.customerName} · ${r.code} · ${formatTime(r.startAt, r.restaurant.timeZone)}`,
   });

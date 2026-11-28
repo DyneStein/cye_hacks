@@ -60,7 +60,7 @@ Open the site a minute before presenting so it is warm.
 Without it, every message waits on the host screen as a one-tap `wa.me`
 link, which is the right demo mode. To send automatically, create a Meta
 WhatsApp Business app, get a permanent token and phone number id, approve a
-utility template named `mezbaan_guest_update` with one body parameter, and
+utility template named `dishly_guest_update` with one body parameter, and
 set `WHATSAPP_TOKEN` and `WHATSAPP_PHONE_NUMBER_ID` on Render.
 
 ## Alternative: Vercel

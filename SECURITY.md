@@ -1,6 +1,6 @@
 # Security
 
-How Mezbaan is protected, what is deliberately public, and what is not
+How dish.ly is protected, what is deliberately public, and what is not
 claimed. Written honestly: nothing here is "unhackable", and nothing that
 ships to a browser can be kept secret.
 

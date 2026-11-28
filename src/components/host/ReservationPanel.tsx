@@ -506,7 +506,7 @@ function GuestBox({
   if (!guest) {
     return (
       <p className="rounded-xl bg-gray-2 p-3 text-sm text-gray-11 ring-1 ring-gray-5">
-        No guest profile: add their WhatsApp number below and Mezbaan will remember their visits,
+        No guest profile: add their WhatsApp number below and dish.ly will remember their visits,
         allergies and notes.
       </p>
     );

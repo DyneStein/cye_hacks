@@ -128,7 +128,7 @@ export default function FloorBoard({ initial }: { initial: Floor }) {
             <Clock className="mt-0.5 size-4 shrink-0" />
             <span>
               Free-up times are estimates from your planning time ({floor.policy.cleaningMins} min
-              cleaning included) until Mezbaan has learned from your own meals: {floor.mealsLearned}{" "}
+              cleaning included) until dish.ly has learned from your own meals: {floor.mealsLearned}{" "}
               recorded so far. Tap &ldquo;Guests left&rdquo; when tables empty to teach it.
             </span>
           </p>

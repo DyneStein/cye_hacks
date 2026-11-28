@@ -185,7 +185,7 @@ export default function ReservationSettings({
         hint="Used to plan every booking and to release tables nobody comes for."
       >
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
-          <Field label="Planning meal length" hint="min, until Mezbaan learns yours">
+          <Field label="Planning meal length" hint="min, until dish.ly learns yours">
             <input
               type="number"
               min={30}

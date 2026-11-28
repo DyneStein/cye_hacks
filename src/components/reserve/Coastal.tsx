@@ -3,7 +3,7 @@ import { X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 /**
- * Shared pieces of the guest booking pages, in Mezbaan's navy and neutral
+ * Shared pieces of the guest booking pages, in dish.ly's navy and neutral
  * palette (globals.css).
  */
 

@@ -1,10 +1,10 @@
-# How Mezbaan works
+# How dish.ly works
 
 > The host screen, guest profiles, floor plan, per-day hours, closures and
 > pacing are described in [`HOST_SCREEN.md`](./HOST_SCREEN.md). This document
 > covers the engine underneath them.
 
-How Mezbaan books tables, knows which ones are free, and fills them again, for
+How dish.ly books tables, knows which ones are free, and fills them again, for
 small and medium family restaurants in Pakistan. Everything below is built and
 running, except where §7 and §9 say "next". Examples use the demo restaurant
 (`npm run db:seed`): **Saffron Courtyard**, a fictional Islamabad family
@@ -295,7 +295,7 @@ For a 14-table Islamabad family restaurant averaging PKR 2,400 a guest:
 - **No double bookings, ever**, which is the complaint that loses regulars.
 
 **Versus existing reservation tools** (generic booking widgets, phone
-diaries, Google Sheets): those know bookings, not the floor. Mezbaan knows
+diaries, Google Sheets): those know bookings, not the floor. dish.ly knows
 when each table sat, ordered, asked for the bill, paid and was cleaned, and
 that is exactly what turns "probably free around 9" into an honest, improving
 estimate. It costs nothing extra to run, works on a host's phone, speaks

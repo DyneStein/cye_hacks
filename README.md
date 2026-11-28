@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="docs/media/demo-landing-3d.mp4"><img src="docs/media/demo-landing-3d.gif" alt="The Mezbaan landing page: a live 3D restaurant the camera walks through as you scroll, ending in a top-down view that becomes the host stand" width="100%" /></a>
+<a href="docs/media/demo-landing.mp4"><img src="docs/media/demo-landing.gif" alt="The dish.ly landing page at dishly.wyibe.com" width="100%" /></a>
 
-<sub>The landing page: a live 3D restaurant. Scroll and the camera walks through a service, then rises until the room becomes the host stand. Click for the full-quality video.</sub>
+<sub>The live site, <a href="https://dishly.wyibe.com">dishly.wyibe.com</a>. Click for the full-quality video.</sub>
 
-# Mezbaan
+# dish.ly
 
 **The front-of-house platform for restaurants: the door, the floor and the table on one screen.**
 
@@ -24,7 +24,7 @@ Capital Youth Expo 2026 · Innovation Sprint · Track: Open Innovation
 
 ---
 
-Mezbaan (Urdu for "host") is an operating system for restaurant front of
+dish.ly is an operating system for restaurant front of
 house. It shows the live room, takes bookings that can never clash, runs a
 waiting list on the guest's own phone, learns how long tables take to turn,
 and puts no-show tables back on sale by itself.
@@ -50,7 +50,7 @@ window (17 to 28 November 2026).
 
 - [The problem](#the-problem)
 - [See it in action](#see-it-in-action)
-- [What Mezbaan does](#what-mezbaan-does)
+- [What dish.ly does](#what-dishly-does)
 - [Screens](#screens)
 - [How it fits together](#how-it-fits-together)
 - [Demo credentials](#demo-credentials)
@@ -68,37 +68,17 @@ are turned away.
 
 ## See it in action
 
-Every clip below was recorded from the running app on the seeded demo
-restaurant. Click any clip for the full-quality MP4.
+Recorded from the live deployment at [dishly.wyibe.com](https://dishly.wyibe.com).
+Click a clip for the full-quality MP4.
 
-### The host stand
+### Inside the restaurant
 
-Sign in as the owner, seat a walk-in of two at the suggested table, slide the
-evening forward to see tonight before it happens, then switch to the timeline.
+The owner's dashboard, then the POS terminal, the host's live floor, the
+kitchen display, the menu and the table QR codes.
 
-<a href="docs/media/demo-host-stand.mp4"><img src="docs/media/demo-host-stand.gif" alt="Host stand demo: walk-in seated, time slider, timeline view" width="100%" /></a>
+<a href="docs/media/demo-tour.mp4"><img src="docs/media/demo-tour.gif" alt="dish.ly app tour: dashboard, POS, host floor, kitchen, menu, table QR codes" width="100%" /></a>
 
-### On the guest's phone
-
-<table>
-  <tr>
-    <th width="33%">Book a table</th>
-    <th width="33%">Order from the table QR</th>
-    <th width="34%">The kitchen sees it</th>
-  </tr>
-  <tr>
-    <td valign="top"><a href="docs/media/demo-guest-booking.mp4"><img src="docs/media/demo-guest-booking.gif" alt="Guest booking: date, time, party, details, table, confirmed" width="100%" /></a></td>
-    <td valign="top"><a href="docs/media/demo-qr-ordering.mp4"><img src="docs/media/demo-qr-ordering.gif" alt="QR ordering: add items and place the order" width="100%" /></a></td>
-    <td valign="top"><a href="docs/media/demo-kitchen-board.mp4"><img src="docs/media/demo-kitchen-board.gif" alt="Kitchen board: the new order arrives, preparing, served" width="100%" /></a></td>
-  </tr>
-  <tr>
-    <td valign="top">Pick a time, say who is coming, choose a table. Confirmed with a code in seconds. No account, no app.</td>
-    <td valign="top">The table's own QR opens its menu. The order goes straight to the kitchen and marks the table seated.</td>
-    <td valign="top">New orders arrive by themselves. Preparing and served move the table on the host's floor.</td>
-  </tr>
-</table>
-
-## What Mezbaan does
+## What dish.ly does
 
 | For | What |
 |---|---|
@@ -178,38 +158,36 @@ the camera box for demos.
 
 ## Screens
 
-<img src="docs/media/landing.png" alt="Landing page: Fill every table, next to a live 3D model of the restaurant" width="100%" />
+All taken from the live site, [dishly.wyibe.com](https://dishly.wyibe.com).
+
+<img src="docs/media/landing.png" alt="dish.ly landing page: The operating system for every kitchen" width="100%" />
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/media/host-floor.png" alt="Host stand: the live floor" /><br /><b>Host stand.</b> The live room with every table's state, the night's bookings and the WhatsApp messages to send.</td>
-    <td width="50%"><img src="docs/media/host-timeline.png" alt="Host stand: timeline" /><br /><b>Timeline.</b> Every table across the evening: who is eating, who is booked next, where the gaps are.</td>
+    <td width="50%"><img src="docs/media/app-dashboard.png" alt="Owner dashboard" /><br /><b>Owner dashboard.</b> Revenue, open requests, tables calling a waiter or asking for the bill, and active orders.</td>
+    <td width="50%"><img src="docs/media/app-pos.png" alt="POS terminal" /><br /><b>POS terminal.</b> Dine-in, takeaway and delivery, with the shift, drawer and tax on one screen.</td>
   </tr>
   <tr>
-    <td><img src="docs/media/host-walkin.png" alt="Walk-in dialog" /><br /><b>Walk-in.</b> Tap the party size; the best free tables are suggested first.</td>
-    <td><img src="docs/media/insights.png" alt="Insights" /><br /><b>Insights.</b> Utilisation, turn times by party size, no-shows, waiting list accuracy.</td>
+    <td><img src="docs/media/app-host-floor.png" alt="Host screen" /><br /><b>Host screen.</b> The room drawn live: every table's state, bookings, walk-ins and the waiting list.</td>
+    <td><img src="docs/media/app-menu.png" alt="Menu" /><br /><b>Menu.</b> Categories, deals and dishes with photos. Changes reach guests on their next scan.</td>
   </tr>
   <tr>
-    <td><img src="docs/media/floor-plan-editor.png" alt="Floor plan editor" /><br /><b>Floor plan editor.</b> Drag tables to where they stand; add walls, windows, the kitchen.</td>
-    <td><img src="docs/media/guest-book.png" alt="Guest book" /><br /><b>Guest book.</b> VIPs, allergies, visits and no-shows, built from bookings automatically.</td>
+    <td><img src="docs/media/app-table-qr.png" alt="Table QR codes" /><br /><b>Table QR codes.</b> One code per table, printed and stuck on the table. That's the whole set-up.</td>
+    <td><img src="docs/media/app-setup.png" alt="Restaurant setup" /><br /><b>Set-up.</b> Restaurant details, menu and table links, ready for a first service.</td>
   </tr>
   <tr>
-    <td><img src="docs/media/qr-codes.png" alt="Printable table QR codes" /><br /><b>Table QR codes.</b> One private code per table, ready to print.</td>
-    <td><img src="docs/media/login.png" alt="Staff sign in" /><br /><b>Staff sign in.</b> Owner and host roles, with one-tap demo accounts.</td>
+    <td><img src="docs/media/app-reservations.png" alt="Reservations" /><br /><b>Reservations.</b> The next 14 days of bookings, with the booking and waiting-list links to share.</td>
+    <td><img src="docs/media/pricing.png" alt="Pricing" /><br /><b>Pricing.</b> One monthly price per restaurant, not per till.</td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="25%"><img src="docs/media/phone-landing.png" alt="Landing page on a phone" /><br /><sub>Landing page</sub></td>
-    <td width="25%"><img src="docs/media/phone-booking.png" alt="Booking on a phone" /><br /><sub>Book a table</sub></td>
-    <td width="25%"><img src="docs/media/phone-waitlist.png" alt="Waiting list on a phone" /><br /><sub>Join the waiting list</sub></td>
-    <td width="25%"><img src="docs/media/phone-table-order.png" alt="Table ordering on a phone" /><br /><sub>Order at the table</sub></td>
+    <td width="33%"><img src="docs/media/phone-landing.png" alt="dish.ly on a phone" /><br /><sub>Landing page on a phone</sub></td>
+    <td width="33%"><img src="docs/media/phone-waiter.png" alt="Waiter board on a phone" /><br /><sub>Waiter board: calls, bill requests and orders to serve</sub></td>
+    <td width="34%"><img src="docs/media/phone-pricing.png" alt="Pricing on a phone" /><br /><sub>Pricing</sub></td>
   </tr>
 </table>
-
-Every screen is laid out for phones (360 px and up), laptops (1280 x 720) and
-large desktop monitors; the host stand is also comfortable on a tablet at the door.
 
 ## How it fits together
 
@@ -249,8 +227,8 @@ busy evening in progress.
 
 | Role | Email | Password |
 |---|---|---|
-| Owner (everything) | `owner@mezbaan.demo` | `demo1234` |
-| Host (host screen only) | `host@mezbaan.demo` | `demo1234` |
+| Owner (everything) | `owner@dishly.demo` | `demo1234` |
+| Host (host screen only) | `host@dishly.demo` | `demo1234` |
 
 The sign-in page also has one-tap Owner and Host demo buttons.
 Guest pages: `/r/saffron-courtyard/reserve` and `/r/saffron-courtyard/waitlist`.
@@ -281,11 +259,11 @@ npm run typecheck && npm run lint
 End-to-end (Playwright, against a running server and a local test database):
 
 ```bash
-createdb mezbaan_test
-DATABASE_URL=postgresql://postgres@127.0.0.1:5432/mezbaan_test npx prisma migrate deploy
+createdb dishly_test
+DATABASE_URL=postgresql://postgres@127.0.0.1:5432/dishly_test npx prisma migrate deploy
 npm run build
-AUTH_SECRET=$(openssl rand -hex 32) DATABASE_URL=postgresql://postgres@127.0.0.1:5432/mezbaan_test npx next start -p 3100 &
-E2E_DATABASE_URL=postgresql://postgres@127.0.0.1:5432/mezbaan_test npm run test:e2e
+AUTH_SECRET=$(openssl rand -hex 32) DATABASE_URL=postgresql://postgres@127.0.0.1:5432/dishly_test npx next start -p 3100 &
+E2E_DATABASE_URL=postgresql://postgres@127.0.0.1:5432/dishly_test npm run test:e2e
 ```
 
 The nine e2e tests cover: seating a booking, a walk-in and a pushed-together
@@ -371,7 +349,7 @@ landing page (`src/components/landing/`) is built in code from primitive
 shapes and canvas-drawn textures: no 3D model files, no stock images, nothing
 loaded from another site. The
 screenshots and clips in `docs/media/` were recorded with Playwright from the
-running app on the seeded demo data.
+live deployment at dishly.wyibe.com.
 
 **AI assistance:** AI coding assistants (Claude Code) were used while
 building, as the rules allow.

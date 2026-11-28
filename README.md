@@ -18,7 +18,7 @@ Capital Youth Expo 2026 · Innovation Sprint · Track: Open Innovation
 ![Tests](https://img.shields.io/badge/tests-62_unit_%2B_9_e2e-ea6a12)
 ![License: MIT](https://img.shields.io/badge/license-MIT-4a5468)
 
-[**Live demo**](https://dishly.wyibe.com) · [Watch the demos](#see-it-in-action) · [Screenshots](#screens) · [How it works](docs/DESIGN.md) · [Run it locally](#run-it-locally)
+[**Live demo**](https://dishly.wyibe.com) · [Slides](https://docs.google.com/presentation/d/16CIKbwcezqtHYKfCHOJZj--CT4k0UAnX/edit?usp=sharing) · [Watch the demos](#see-it-in-action) · [Screenshots](#screens) · [How it works](docs/DESIGN.md) · [Run it locally](#run-it-locally)
 
 </div>
 
@@ -43,7 +43,7 @@ window (17 to 28 November 2026).
 |---|---|
 | **Live site** | https://dishly.wyibe.com |
 | **Demo video (2 min)** | _add the video link here_ |
-| **Slides** | _add the deck link here_ |
+| **Slides** | [Pitch deck (Google Slides)](https://docs.google.com/presentation/d/16CIKbwcezqtHYKfCHOJZj--CT4k0UAnX/edit?usp=sharing) |
 | **Try it** | Sign in with one tap as **Owner** or **Host** on the login page. Credentials [below](#demo-credentials). |
 
 ## Contents

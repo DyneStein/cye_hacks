@@ -1,47 +1,37 @@
 import Link from "next/link";
-import {
-  CalendarCheck,
-  Clock4,
-  LayoutGrid,
-  ShieldCheck,
-  Smartphone,
-  UsersRound,
-} from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Wordmark } from "@/components/Brand";
+import HeroStage from "@/components/landing/HeroStage";
+import { PhoneTrio, TiltIn } from "@/components/landing/ScrollMotion";
 import { prisma } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
 
-const FEATURES = [
+/** The promises, one line each. Every one of them is a screen you can open in the demo. */
+const PROMISES = [
   {
-    icon: LayoutGrid,
-    title: "The live room, drawn",
-    body: "Every table on one screen: free, seated, bill, cleaning, reserved. Drag a party onto a table to seat them.",
+    title: "Nobody queues just to order.",
+    body: "A QR on every table. Guests order and ask for the bill from their phone.",
   },
   {
-    icon: ShieldCheck,
-    title: "Double booking is impossible",
-    body: "Postgres itself refuses two overlapping bookings on one table. Two guests clicking at once: exactly one wins.",
+    title: "Less running for your waiters.",
+    body: "Orders, bill requests and waiter calls arrive on one board, not by waving.",
   },
   {
-    icon: Clock4,
-    title: "It learns your turn times",
-    body: "From your own meals, it estimates when each table frees up, so quotes at the door are honest.",
+    title: "Never two parties for one table.",
+    body: "The database itself refuses a clash. Two guests click at once: one wins.",
   },
   {
-    icon: UsersRound,
-    title: "A waiting list from the phone",
-    body: "Guests scan a QR at the door, wait in their car, and get a WhatsApp when their table is ready.",
+    title: "A no-show is a table back on sale.",
+    body: "A reminder before, a grace period after, then the waiting list gets the table.",
   },
   {
-    icon: CalendarCheck,
-    title: "No-shows go back on sale",
-    body: "A reminder before, a grace period after, then the table is released to walk-ins automatically.",
+    title: "The wait you quote is the wait they get.",
+    body: "Turn times are learned from your own meals, with a range, not a guess.",
   },
   {
-    icon: Smartphone,
-    title: "No app, no account",
-    body: "Guests book with a WhatsApp number. Their link is the key to confirm, run late or cancel.",
+    title: "Nothing for guests to download.",
+    body: "Booking, waiting list and ordering all run in the phone's browser.",
   },
 ];
 
@@ -49,104 +39,127 @@ export default async function Home() {
   const demo = await prisma.restaurant
     .findFirst({ orderBy: { createdAt: "asc" }, select: { slug: true, name: true } })
     .catch(() => null);
-  return (
-    <div className="flex flex-1 flex-col">
-      <header className="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-4">
-        <Wordmark className="text-xl text-gray-12" />
-        <Link
-          href="/login"
-          className="flex min-h-10 items-center rounded-xl bg-brand-9 px-4 text-sm font-bold text-white hover:bg-brand-10"
-        >
-          Staff sign in
-        </Link>
-      </header>
 
-      <main className="mx-auto w-full max-w-6xl flex-1 px-4 pb-16">
-        <section className="grid items-center gap-8 py-10 md:grid-cols-[1.2fr_1fr] md:py-16">
-          <div>
-            <p className="text-xs font-bold tracking-[0.18em] text-tangerine-11 uppercase">
-              The smart host stand
-            </p>
-            <h1 className="mt-2 text-4xl leading-tight font-black tracking-tight text-gray-12 md:text-5xl">
-              Fill every table. Turn away nobody you could have seated.
-            </h1>
-            <p className="mt-4 max-w-xl text-lg text-gray-11">
-              One platform for restaurant front of house: a live view of the room,
-              bookings that can&apos;t clash, a waiting list and table ordering on the guest&apos;s
-              phone, and no-shows that release themselves.
-            </p>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <Link
-                href="/login"
-                className="flex min-h-12 items-center rounded-xl bg-tangerine-9 px-5 font-bold text-on-tangerine hover:bg-tangerine-10"
-              >
-                Open the host screen
-              </Link>
-              {demo && (
-                <Link
-                  href={`/r/${demo.slug}/reserve`}
-                  className="flex min-h-12 items-center rounded-xl px-5 font-semibold text-gray-12 ring-1 ring-gray-7 hover:bg-gray-3"
-                >
-                  Book a table as a guest
-                </Link>
-              )}
-            </div>
-            {demo && (
-              <p className="mt-3 text-sm text-gray-11">
-                Demo restaurant: {demo.name}. Try the{" "}
-                <Link
-                  href={`/r/${demo.slug}/waitlist`}
-                  className="font-semibold text-brand-11 underline"
-                >
-                  waiting list
-                </Link>{" "}
-                too.
-              </p>
-            )}
+  return (
+    <div className="flex flex-1 flex-col bg-panel">
+      <main className="flex-1">
+        <HeroStage demoSlug={demo?.slug ?? null} />
+
+        {/* The real product, standing up as you arrive. */}
+        <section className="relative overflow-hidden bg-[#0b1430] pb-24 text-white">
+          <div className="mx-auto max-w-6xl px-5 pt-10 text-center">
+            <p className="text-sm font-semibold text-tangerine-7">The host stand</p>
+            <h2 className="mx-auto mt-3 max-w-2xl text-3xl font-semibold tracking-tight text-balance sm:text-5xl">
+              The whole room, live, at the door.
+            </h2>
           </div>
-          <div aria-hidden="true" className="rounded-3xl bg-panel p-5 shadow-sm ring-1 ring-gray-5">
-            <div className="grid grid-cols-4 gap-2">
-              {[
-                ["T-01", "bg-success-3 ring-success-7", "Free"],
-                ["T-02", "bg-tangerine-3 ring-tangerine-7", "42m"],
-                ["T-03", "bg-tangerine-9 ring-tangerine-10 text-on-tangerine", "Bill"],
-                ["T-04", "bg-brand-3 ring-brand-7", "8:30"],
-                ["F-01", "bg-tangerine-3 ring-tangerine-7", "1h 05"],
-                ["F-02", "bg-gray-4 ring-gray-7", "Clean"],
-                ["F-03", "bg-success-3 ring-success-9", "Ready"],
-                ["R-01", "bg-brand-3 ring-brand-7", "9:00"],
-              ].map(([name, tone, line]) => (
-                <div key={name} className={`rounded-xl p-2 text-center ring-1 ${tone}`}>
-                  <p className="text-sm font-black">{name}</p>
-                  <p className="text-xs font-semibold opacity-80">{line}</p>
-                </div>
-              ))}
-            </div>
-            <div className="mt-4 rounded-xl bg-gray-2 p-3 text-sm ring-1 ring-gray-5">
-              <p className="font-semibold">Next free for 6: F-01 at ~9:10 pm</p>
-              <p className="text-gray-11">3 parties waiting · quote 25 to 35 min</p>
-            </div>
+          <div className="mx-auto mt-14 max-w-6xl px-5">
+            <TiltIn>
+              <div className="overflow-hidden rounded-xl bg-white shadow-[0_50px_120px_-30px_rgb(0_0_0/0.7)] ring-1 ring-white/15">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/screens/host-floor.jpg"
+                  alt="The host stand: the night's bookings on the left, the live floor plan with every table's state on the right."
+                  width={2000}
+                  height={1250}
+                  className="block h-auto w-full"
+                />
+              </div>
+            </TiltIn>
           </div>
         </section>
 
-        <section aria-labelledby="features" className="py-6">
-          <h2 id="features" className="sr-only">
-            What it does
+        {/* The promises, plainly. */}
+        <section className="mx-auto max-w-6xl px-5 py-24 sm:py-32">
+          <h2 className="max-w-2xl text-3xl font-semibold tracking-tight text-balance text-gray-12 sm:text-5xl">
+            Six things your restaurant stops worrying about.
           </h2>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {FEATURES.map((f) => (
-              <div key={f.title} className="rounded-2xl bg-panel p-5 ring-1 ring-gray-5">
-                <f.icon className="size-6 text-tangerine-11" />
-                <h3 className="mt-3 font-bold text-gray-12">{f.title}</h3>
-                <p className="mt-1 text-sm text-gray-11">{f.body}</p>
+          <div className="mt-14 grid gap-px overflow-hidden rounded-2xl bg-gray-5 ring-1 ring-gray-5 sm:grid-cols-2 lg:grid-cols-3">
+            {PROMISES.map((p, i) => (
+              <div key={p.title} className="bg-panel p-7 sm:p-8">
+                <p className="font-mono text-xs text-tangerine-10">0{i + 1}</p>
+                <h3 className="mt-5 text-xl leading-snug font-semibold tracking-tight text-gray-12 sm:text-2xl">
+                  {p.title}
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-gray-11">{p.body}</p>
               </div>
             ))}
           </div>
         </section>
+
+        {/* The guest's side. */}
+        <section className="overflow-hidden border-t border-gray-4 bg-background py-24 sm:py-32">
+          <div className="mx-auto max-w-6xl px-5">
+            <div className="mx-auto max-w-2xl text-center">
+              <h2 className="text-3xl font-semibold tracking-tight text-balance text-gray-12 sm:text-5xl">
+                Guests need nothing but their phone.
+              </h2>
+              <p className="mt-4 text-gray-11">
+                No app, no account. A WhatsApp number is the whole sign-up.
+              </p>
+            </div>
+            <div className="mt-16">
+              <PhoneTrio
+                phones={[
+                  {
+                    src: "/screens/phone-booking.jpg",
+                    label: "Book a table",
+                    alt: "Booking a table on a phone",
+                  },
+                  {
+                    src: "/screens/phone-table-order.jpg",
+                    label: "Order at the table",
+                    alt: "Ordering from the table QR on a phone",
+                  },
+                  {
+                    src: "/screens/phone-waitlist.jpg",
+                    label: "Wait in the car",
+                    alt: "Joining the waiting list on a phone",
+                  },
+                ]}
+              />
+            </div>
+          </div>
+        </section>
+
+        {/* Call to action. */}
+        <section className="mx-auto max-w-6xl px-5 py-24">
+          <div className="relative isolate overflow-hidden rounded-3xl bg-[#0b1430] px-6 py-16 text-center text-white sm:px-12">
+            <div
+              aria-hidden="true"
+              className="absolute top-1/2 left-1/2 -z-10 h-72 w-[44rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand-7 opacity-40 blur-[110px]"
+            />
+            <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-5xl">
+              Run tonight&apos;s service at {demo?.name ?? "the demo restaurant"}.
+            </h2>
+            <p className="mx-auto mt-4 max-w-lg text-white/70">
+              Fourteen tables and a busy evening already in progress. One tap to sign in.
+            </p>
+            <div className="mt-9 flex flex-wrap justify-center gap-3">
+              <Link
+                href="/login"
+                className="flex min-h-12 items-center gap-2 rounded-full bg-tangerine-9 px-6 font-semibold text-white shadow-lg shadow-tangerine-9/30 hover:bg-tangerine-10"
+              >
+                Open the live demo <ArrowRight className="size-4" />
+              </Link>
+              {demo && (
+                <Link
+                  href={`/r/${demo.slug}/reserve`}
+                  className="flex min-h-12 items-center rounded-full px-6 font-semibold text-white ring-1 ring-white/25 hover:bg-white/10"
+                >
+                  Book as a guest
+                </Link>
+              )}
+            </div>
+          </div>
+        </section>
       </main>
 
-      <footer className="border-t border-gray-5 py-6 text-center text-sm text-gray-11">
-        Mezbaan · built for Capital Youth Expo 2026, Innovation Sprint (Open Innovation track)
+      <footer className="border-t border-gray-4">
+        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-5 py-8 text-sm text-gray-10 sm:flex-row">
+          <Wordmark className="text-sm text-gray-12" />
+          <p>Built for Capital Youth Expo 2026 · Innovation Sprint, Open Innovation track</p>
+        </div>
       </footer>
     </div>
   );

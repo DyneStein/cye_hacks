@@ -579,25 +579,25 @@ export default function HostWorkspace({
           {isToday && (
             <div className="flex shrink-0 items-center gap-3 text-xs text-gray-11">
               <span>
-                <strong className="text-base font-black text-success-11 tabular-nums">
+                <strong className="text-base font-bold text-success-11 tabular-nums">
                   {freeNow}
                 </strong>{" "}
                 free
               </span>
               <span>
-                <strong className="text-base font-black text-tangerine-11 tabular-nums">
+                <strong className="text-base font-bold text-tangerine-11 tabular-nums">
                   {floor.covers}
                 </strong>{" "}
                 guests in
               </span>
               <span>
-                <strong className="text-base font-black text-brand-11 tabular-nums">
+                <strong className="text-base font-bold text-brand-11 tabular-nums">
                   {arrivingSoon}
                 </strong>{" "}
                 due in 2h
               </span>
               <span>
-                <strong className="text-base font-black text-gray-12 tabular-nums">
+                <strong className="text-base font-bold text-gray-12 tabular-nums">
                   {floor.waitlist.length}
                 </strong>{" "}
                 waiting

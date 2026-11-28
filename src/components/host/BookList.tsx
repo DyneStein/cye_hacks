@@ -216,7 +216,7 @@ function BookingRow({
         aria-label={`${b.customerName}, ${b.partySize} guests, ${clock(b.startAt, tz)}`}
       >
         <div className="w-14 shrink-0 pt-0.5 text-center">
-          <p className="text-sm font-black text-gray-12 tabular-nums">{clock(b.startAt, tz)}</p>
+          <p className="text-sm font-bold text-gray-12 tabular-nums">{clock(b.startAt, tz)}</p>
           {b.status === "CONFIRMED" && isToday ? (
             <p
               className={cn("text-[11px] font-semibold", late ? "text-danger-11" : "text-gray-11")}
@@ -250,7 +250,10 @@ function BookingRow({
             {b.tables.length ? b.tables.map((t) => t.name).join(" + ") : "No table"} ·{" "}
             {SOURCE_LABEL[b.source]}
             {b.guestConfirmed && (
-              <span className="ml-1 font-semibold text-success-11">✓ coming</span>
+              <span className="ml-1.5 inline-flex items-center gap-0.5 font-semibold text-success-11">
+                <CheckCircle2 className="size-3" aria-hidden="true" />
+                Confirmed
+              </span>
             )}
             {b.lateUntil && b.status === "CONFIRMED" && (
               <span className="ml-1 font-semibold text-tangerine-11">
@@ -323,7 +326,7 @@ function WaitRow({
             }
           />
         )}
-        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gray-4 text-sm font-black text-gray-12">
+        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gray-4 text-sm font-bold text-gray-12">
           {notified ? <BellRing className="size-4 text-tangerine-11" /> : (w.position ?? "–")}
         </span>
         <div className="min-w-0 flex-1">

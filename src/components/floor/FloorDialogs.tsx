@@ -182,7 +182,7 @@ export function TableSheet({
               <p className="text-xs font-bold tracking-wide text-tangerine-11 uppercase">
                 Estimated, not confirmed
               </p>
-              <p className="mt-1 text-lg font-black text-gray-12">
+              <p className="mt-1 text-lg font-bold text-gray-12">
                 Free ~{clock(t.estimate.freeAt, tz)}{" "}
                 <span className="text-sm font-semibold text-gray-11">
                   ({clock(t.estimate.low, tz)}–{clock(t.estimate.high, tz)})
@@ -409,7 +409,7 @@ export function TableSheet({
 function Fact({ label, value }: { label: string; value: React.ReactNode }) {
   return (
     <div className="rounded-xl bg-gray-3 py-2">
-      <p className="text-base font-black text-gray-12 tabular-nums">{value}</p>
+      <p className="text-base font-bold text-gray-12 tabular-nums">{value}</p>
       <p className="text-[11px] text-gray-11">{label}</p>
     </div>
   );

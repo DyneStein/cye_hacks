@@ -86,7 +86,7 @@ export function ReservationPanel({
         <div className="min-w-0 flex-1">
           {r ? (
             <>
-              <p className="truncate text-lg font-black text-gray-12">
+              <p className="truncate text-lg font-bold text-gray-12">
                 {r.customerName} <span className="text-gray-11">×{r.partySize}</span>
               </p>
               <p className="text-xs text-gray-11">
@@ -105,9 +105,7 @@ export function ReservationPanel({
               </span>
             </>
           ) : (
-            <p className="text-lg font-black text-gray-12">
-              {error ? "Couldn't load" : "Loading…"}
-            </p>
+            <p className="text-lg font-bold text-gray-12">{error ? "Couldn't load" : "Loading…"}</p>
           )}
         </div>
         <button
@@ -281,7 +279,7 @@ function Body({
             disabled={busy}
             className={cn(btn.quiet, r.arrivedAt && "bg-success-3 ring-success-7")}
           >
-            <DoorOpen className="size-4" /> {r.arrivedAt ? "Arrived ✓" : "Arrived, wait"}
+            <DoorOpen className="size-4" /> {r.arrivedAt ? "Arrived" : "Arrived, wait"}
           </button>
           <button onClick={onChangeTable} disabled={busy} className={btn.quiet}>
             <ArrowRightLeft className="size-4" /> Other table
@@ -568,7 +566,7 @@ function GuestBox({
           ["Spent", guest.spendCents ? money(guest.spendCents, currency) : "–"],
         ].map(([label, value]) => (
           <div key={label as string} className="rounded-lg bg-gray-3 px-1 py-1.5">
-            <p className="truncate text-xs font-black text-gray-12 tabular-nums">{value}</p>
+            <p className="truncate text-xs font-bold text-gray-12 tabular-nums">{value}</p>
             <p className="text-[10px] text-gray-11">{label}</p>
           </div>
         ))}

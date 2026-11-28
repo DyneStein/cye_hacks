@@ -51,7 +51,7 @@ export default async function InsightsPage({ searchParams }: Props) {
         <p className="text-xs font-bold tracking-[0.18em] text-tangerine-8 uppercase">
           Revenue recovered
         </p>
-        <p className="mt-1 text-4xl font-black tabular-nums">{money(d.recovered.totalCents)}</p>
+        <p className="mt-1 text-4xl font-bold tabular-nums">{money(d.recovered.totalCents)}</p>
         <p className="mt-2 max-w-2xl text-sm text-white/80">
           {money(d.recovered.waitlistRevenueCents)} from {d.waitlist.seated} waiting-list{" "}
           {d.waitlist.seated === 1 ? "party" : "parties"} who would otherwise have been turned away,
@@ -250,7 +250,7 @@ function Tile({
       <p className="text-xs font-semibold tracking-wide text-gray-11 uppercase">{label}</p>
       <p
         className={cn(
-          "mt-1 text-2xl font-black tabular-nums",
+          "mt-1 text-2xl font-bold tabular-nums",
           tone === "warn" ? "text-tangerine-11" : "text-gray-12",
         )}
       >

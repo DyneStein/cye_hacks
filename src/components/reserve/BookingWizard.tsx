@@ -215,7 +215,7 @@ export default function BookingWizard({
                 <p className="text-sm text-gray-11">Show this code at the door</p>
               </div>
             </div>
-            <p className="mt-4 rounded-xl bg-gray-3 py-3 text-center font-mono text-3xl font-black tracking-[0.2em] text-gray-12">
+            <p className="mt-4 rounded-xl bg-gray-3 py-3 text-center font-mono text-3xl font-bold tracking-[0.2em] text-gray-12">
               {booked.code}
             </p>
             <dl className="mt-4 grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-sm">
@@ -265,7 +265,7 @@ export default function BookingWizard({
           logoUrl={restaurant.logoUrl}
           compact
         >
-          <p className="mt-2 max-w-[16rem] text-sm font-medium text-gray-12">
+          <p className="mt-2 max-w-xs text-sm text-gray-12">
             Instant confirmation. No account, no app: just your WhatsApp number.
           </p>
         </WaveHeader>
@@ -277,7 +277,14 @@ export default function BookingWizard({
           step === 1 && "-mt-12",
         )}
       >
-        <div className={cn("overflow-hidden", step === 1 ? "mx-4 rounded-t-2xl" : "")}>
+        <div
+          className={cn(
+            "overflow-hidden",
+            step === 1
+              ? "mx-4 rounded-2xl shadow-[0_4px_16px_-4px_rgb(15_23_42/0.12)] ring-1 ring-gray-5"
+              : "border-b border-gray-5",
+          )}
+        >
           <StepHeader
             step={step}
             total={STEPS}

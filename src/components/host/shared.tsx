@@ -48,7 +48,7 @@ export function Stepper({
       >
         <Minus className="size-4" />
       </button>
-      <span className="w-9 text-center text-lg font-black text-gray-12 tabular-nums">{value}</span>
+      <span className="w-9 text-center text-lg font-bold text-gray-12 tabular-nums">{value}</span>
       <button
         type="button"
         aria-label={`More ${label}`}

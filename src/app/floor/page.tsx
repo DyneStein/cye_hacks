@@ -40,9 +40,7 @@ export default async function FloorPage({
           </Link>
           <LogoMark className="h-8 w-8" />
           <div className="min-w-0 flex-1">
-            <p className="text-base leading-tight font-black tracking-tight text-gray-12 uppercase">
-              Host
-            </p>
+            <p className="text-sm leading-tight font-semibold text-gray-12">Host stand</p>
             <p className="truncate text-xs text-gray-11">
               {session.restaurant.name} · {session.user.name}
             </p>
@@ -55,7 +53,8 @@ export default async function FloorPage({
             href="/orders"
             className="flex min-h-9 items-center gap-1.5 rounded-lg px-3 text-xs font-semibold text-gray-12 ring-1 ring-gray-6 hover:bg-gray-3"
           >
-            <UtensilsCrossed className="size-3.5" /> <span className="hidden sm:inline">Orders</span>
+            <UtensilsCrossed className="size-3.5" />{" "}
+            <span className="hidden sm:inline">Orders</span>
           </Link>
           {isAdmin && (
             <Link

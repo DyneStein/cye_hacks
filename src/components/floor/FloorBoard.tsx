@@ -117,7 +117,7 @@ export default function FloorBoard({ initial }: { initial: Floor }) {
         <div className="grid grid-cols-3 gap-2 sm:grid-cols-6">
           {stats.map((s) => (
             <div key={s.key} className="rounded-xl bg-panel px-3 py-2.5 ring-1 ring-gray-5">
-              <p className={cn("text-2xl font-black tabular-nums", s.tone)}>{s.value}</p>
+              <p className={cn("text-2xl font-bold tabular-nums", s.tone)}>{s.value}</p>
               <p className="text-xs font-medium text-gray-11">{s.label}</p>
             </div>
           ))}
@@ -456,7 +456,7 @@ function TableTile({
       <UtensilsCrossed className={cn("size-5", style.icon)} />
       <span
         className={cn(
-          "mt-1 text-lg leading-tight font-black",
+          "mt-1 text-lg leading-tight font-bold",
           onBill ? "text-on-tangerine" : "text-gray-12",
         )}
       >
@@ -574,7 +574,7 @@ function ArrivalRow({
     <div className="rounded-xl bg-gray-2 p-2.5 ring-1 ring-gray-5">
       <div className="flex items-start gap-2">
         <div className="w-14 shrink-0 text-center">
-          <p className="text-sm font-black text-gray-12 tabular-nums">{clock(r.startAt, tz)}</p>
+          <p className="text-sm font-bold text-gray-12 tabular-nums">{clock(r.startAt, tz)}</p>
           <p
             className={cn(
               "text-[11px] font-semibold",
@@ -591,7 +591,10 @@ function ArrivalRow({
           <p className="truncate text-xs text-gray-11">
             {r.tables.length ? r.tables.map((t) => t.name).join(" + ") : "No table"} · {r.code}
             {r.guestConfirmed && (
-              <span className="ml-1 font-semibold text-success-11">✓ coming</span>
+              <span className="ml-1.5 inline-flex items-center gap-0.5 font-semibold text-success-11">
+                <CheckCircle2 className="size-3" aria-hidden="true" />
+                Confirmed
+              </span>
             )}
             {r.lateUntil && (
               <span className="ml-1 font-semibold text-tangerine-11">
@@ -659,7 +662,7 @@ function WaitRow({
       )}
     >
       <div className="flex items-start gap-2">
-        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gray-4 text-sm font-black text-gray-12">
+        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gray-4 text-sm font-bold text-gray-12">
           {notified ? <BellRing className="size-4 text-tangerine-11" /> : (w.position ?? "–")}
         </span>
         <div className="min-w-0 flex-1">

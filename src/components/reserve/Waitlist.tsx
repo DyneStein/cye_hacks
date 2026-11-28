@@ -72,7 +72,7 @@ export function WaitlistJoin({ restaurant }: { restaurant: Restaurant }) {
         logoUrl={restaurant.logoUrl}
         compact
       >
-        <p className="mt-2 max-w-[16rem] text-sm font-medium text-gray-12">
+        <p className="mt-2 max-w-xs text-sm text-gray-12">
           Wait wherever you like. We&apos;ll WhatsApp you the moment your table is ready.
         </p>
       </WaveHeader>
@@ -256,7 +256,7 @@ export function WaitlistStatus({ restaurant, token }: { restaurant: Restaurant; 
             aria-live="assertive"
           >
             <BellRing className="size-8" />
-            <p className="mt-2 text-2xl font-black uppercase">Your table is ready</p>
+            <p className="mt-2 text-2xl font-semibold tracking-tight">Your table is ready</p>
             <p className="mt-1 font-semibold">
               {s.tables.length ? `${s.tables.join(" + ")} · ` : ""}Please come to the host
               {s.respondBy ? ` by ${time(s.respondBy, tz)}` : ""}.
@@ -270,7 +270,7 @@ export function WaitlistStatus({ restaurant, token }: { restaurant: Restaurant; 
                 <p className="text-xs font-bold tracking-widest text-gray-11 uppercase">
                   Your place
                 </p>
-                <p className="text-6xl leading-none font-black text-gray-12 tabular-nums">
+                <p className="text-6xl leading-none font-bold text-gray-12 tabular-nums">
                   {s.position ?? "–"}
                 </p>
               </div>
@@ -278,7 +278,7 @@ export function WaitlistStatus({ restaurant, token }: { restaurant: Restaurant; 
                 <p className="text-xs font-bold tracking-widest text-gray-11 uppercase">
                   Estimated
                 </p>
-                <p className="text-2xl font-black text-tangerine-11 tabular-nums">
+                <p className="text-2xl font-bold text-tangerine-11 tabular-nums">
                   {mins == null ? "–" : mins === 0 ? "Any minute" : `${mins} min`}
                 </p>
                 {s.etaAt && <p className="text-xs text-gray-11">around {time(s.etaAt, tz)}</p>}

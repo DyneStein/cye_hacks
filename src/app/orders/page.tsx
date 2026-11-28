@@ -22,7 +22,10 @@ export default async function OrdersPage() {
             <ArrowLeft className="size-4" />
           </Link>
           <Wordmark className="text-lg" />
-          <span className="truncate text-sm text-gray-11">{session.restaurant.name} · Orders</span>
+          <span className="hidden h-5 w-px bg-gray-5 sm:block" aria-hidden="true" />
+          <span className="truncate text-sm text-gray-11">
+            {session.restaurant.name} · Kitchen &amp; orders
+          </span>
         </div>
       </header>
       <OrdersBoard />

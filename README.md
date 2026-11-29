@@ -44,7 +44,7 @@ window (17 to 28 November 2026).
 | **Live site** | https://dishly.wyibe.com |
 | **Demo video (2 min)** | [Watch the demo (Google Drive)](https://drive.google.com/file/d/1lti32jPSO1U7jK-d_qD-lGA0wDKEVz94/view?usp=sharing) |
 | **Slides** | [Pitch deck (Google Slides)](https://docs.google.com/presentation/d/16CIKbwcezqtHYKfCHOJZj--CT4k0UAnX/edit?usp=sharing) |
-| **Try it** | Sign in with one tap as **Owner** or **Host** on the login page. Credentials [below](#demo-credentials). |
+| **Try it** | Sign in at [dishly.wyibe.com/login](https://dishly.wyibe.com/login) with the [demo login below](#demo-credentials). |
 
 ## Contents
 
@@ -221,20 +221,11 @@ model, limits) and [`docs/HOST_SCREEN.md`](docs/HOST_SCREEN.md) (the host screen
 
 ## Demo credentials
 
-After seeding (see below), the demo restaurant is **Saffron Courtyard**, a
-fictional 14-table Islamabad family restaurant with 40 days of history and a
-busy evening in progress.
+Sign in to the live site at **[dishly.wyibe.com/login](https://dishly.wyibe.com/login)**:
 
-| Role | Email | Password |
-|---|---|---|
-| Owner (everything) | `owner@dishly.demo` | `demo1234` |
-| Host (host screen only) | `host@dishly.demo` | `demo1234` |
-
-The sign-in page also has one-tap Owner and Host demo buttons.
-Guest pages: `/r/saffron-courtyard/reserve` and `/r/saffron-courtyard/waitlist`.
-
-The seeded evening is relative to the time you seed it, so re-run the seed
-shortly before a demo.
+| Email | Password |
+|---|---|
+| `daniyalhero07@gmail.com` | `Puyapuya@123` |
 
 ## Run it locally
 
